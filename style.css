@@ -1,0 +1,12 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #242d24; background: #f7f6ef; }
+body { margin: 0; line-height: 1.65; }
+header { background: #223b2d; color: white; }
+nav, main { max-width: 46rem; margin: auto; padding: 1.1rem 1.4rem; }
+nav { display: flex; flex-wrap: wrap; gap: .45rem 1rem; }
+nav a { color: #fff; }
+main { padding-bottom: 3rem; }
+h1, h2 { line-height: 1.25; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); }
+a { color: #165941; text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid #ae6224; outline-offset: 3px; }
+.notice { padding: .8rem 1rem; background: #f4e8cc; border-left: .25rem solid #986022; }
